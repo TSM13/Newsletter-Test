@@ -9,8 +9,8 @@
 | # | Question | Why it matters | Status |
 |---|---|---|---|
 | 1 | Founder background — sales, technical, or operations? | Shifts Phase 0 emphasis (selling practice vs building literacy) and flags the Phase 4 risk (outreach avoidance vs demo gold-plating) | **ANSWERED 2026-07-12** — builder-first: build skills + portfolio before sales/marketing skills. Plan restructured (see Decisions). |
-| 2 | Real capacity — hours/week and budget for 6 months? | Sets pacing expectations and the Phase 0 demo time-boxes | **OPEN** |
-| 3 | Which niche does the founder actually know owners in? | Warm access overrides the home-services default (demos re-skin in days) | **OPEN** |
+| 2 | Real capacity — hours/week and budget for 6 months? | Sets pacing expectations and the Phase 0 demo time-boxes | **ANSWERED 2026-07-12** — ~10 hrs/week (maybe up to 15). Demo time-boxes stand at ~3 weeks each (≈30 hrs/demo); full Phase 0 ≈ 3 months. Budget still unstated. |
+| 3 | Which niche does the founder actually know owners in? | Warm access overrides the home-services default (demos re-skin in days) | **ANSWERED 2026-07-12** — no personal owner connections currently. Keeping fictional home-services (Riverside Plumbing) for Phase 0. Consequence: Phase 1 access must be built cold (chambers, trade groups, walk-ins) — the demo-led opener becomes even more important. |
 | 4 | Solo founder, or is a partner possible? | A sales-side or delivery-side partner changes Phase 4 shape significantly | **OPEN** |
 | 5 | Legal/insurance basics — LLC, contracts, liability when an AI system misfires for a client? | Needs answering before the first paid pilot (Phase 2 entry) | **OPEN** |
 
