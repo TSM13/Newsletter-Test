@@ -1,4 +1,4 @@
-# Phase 3 — Sales Engine
+# Phase 4 — Sales Engine
 
 **Milestone (exit criteria):** a repeatable lead flow (leads arriving weekly from at least 2 channels) and 5+ paying clients at full price, with retainer attach rate ≥ 60%.
 
@@ -8,14 +8,14 @@ Turn the credibility machine into a revenue machine. Everything before this was 
 
 ## Entry Criteria
 
-- Phase 2 complete: site + demos live, case studies published.
+- Phase 3 complete: site + demos live, case studies published.
 
 ## Channels, Ranked
 
 Work them in this order; add the next only when the current one is producing.
 
 1. **Referrals from pilots and clients** — highest close rate, zero cost. Systematize it: the referral ask is a scripted step at the end of every successful install and every glowing monthly report. Consider a concrete incentive (a free month of care plan per closed referral).
-2. **Warm network + past interviewees** — everyone from Phase 0 gets the launch announcement with their niche's case study attached.
+2. **Warm network + past interviewees** — everyone from the Phase 1 interviews (and everyone who saw a Phase 0 demo) gets the launch announcement with their niche's case study attached.
 3. **Local, in-person** — chamber events, trade association meetings, supplier counters (the plumbing supply house at 7am), BNI-style groups. For local SMBs, one handshake beats fifty cold emails. Goal: become "the AI person" in the local business community.
 4. **Targeted outreach** — small, personalized batches (10–20/week) to niche businesses with a visible symptom you fix ("I called Tuesday at 2pm and got voicemail — here's what that's costing you" + demo link). Quality over volume; spray-and-pray burns the niche's goodwill.
 5. **Content** — one strong piece per week aimed at the niche: local-SEO pages, a niche newsletter (using the in-house pipeline), short videos of the demos. Compounds slowly; feeds channels 1–4.
@@ -34,7 +34,7 @@ Keep it a fixed, simple shape — this is a productized business:
 
 ## Pricing & Packaging (finalize from pilot data)
 
-- Revisit Phase 0 draft pricing against actual delivery hours from Phase 1 playbooks. Target gross margin: setup packages ≥ 70% at playbook speed; retainers ≥ 80%.
+- Revisit Phase 1 draft pricing against actual delivery hours from Phase 2 playbooks. Target gross margin: setup packages ≥ 70% at playbook speed; retainers ≥ 80%.
 - **Anchor high with a bundle:** all three offers together at a "whole business" price makes individual packages look accessible.
 - Annual retainer prepay option (e.g., 2 months free) — cash flow and churn insurance.
 
@@ -46,7 +46,7 @@ Keep it a fixed, simple shape — this is a productized business:
 | Call → proposal rate | ≥ 50% (if lower: wrong leads or weak demo moment) |
 | Proposal → close rate | ≥ 30% (if lower: pricing story or trust gap) |
 | Retainer attach rate | ≥ 60% (the business's health metric) |
-| Monthly recurring revenue | the number that decides Phase 4 |
+| Monthly recurring revenue | the number that decides Phase 5 |
 | Churn (retainer cancels) | < 5%/mo (if higher: the monthly report isn't proving value) |
 
 ## What We Build Together (in this repo)

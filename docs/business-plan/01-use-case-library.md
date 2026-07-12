@@ -1,6 +1,6 @@
 # AI Use-Case Library for Small Businesses
 
-*The raw material for offers (Phase 0), pilots (Phase 1), the marketing site and demos (Phase 2). Each use case is rated for effort, ROI story strength, demo-ability, and platform risk (how likely the tools SMBs already use will build this in).*
+*The raw material for the demo portfolio (Phase 0), offers (Phase 1), pilots (Phase 2), and the marketing site (Phase 3). Each use case is rated for effort, ROI story strength, demo-ability, and platform risk (how likely the tools SMBs already use will build this in).*
 
 **Ratings:** Effort = Low / Med / High to implement repeatably. Demo = how compelling a working example website/widget would be. Platform risk = Low / Med / High.
 
@@ -56,12 +56,12 @@
 
 ## How to Read This Library
 
-- **Offer construction (Phase 0):** an offer bundles 2–3 use cases from the same row of pain. E.g., "Never Miss a Job" = missed-call text-back + booking chat + speed-to-lead.
-- **Demo priorities (Phase 2):** build demos where Demo = ★★★ first — missed-call text-back, booking chat, AI-rebuilt website before/after, social content engine, and the newsletter (already prototyped in this repo's `tools/` + `workflows/`).
+- **Demo priorities (Phase 0):** build demos where Demo = ★★★ first — AI-rebuilt website before/after, booking chat, missed-call text-back, social content engine, and the newsletter (already prototyped in this repo's `tools/` + `workflows/`). See `02-phase-0-skills-portfolio.md` for the build order.
+- **Offer construction (Phase 1):** an offer bundles 2–3 use cases from the same row of pain. E.g., "Never Miss a Job" = missed-call text-back + booking chat + speed-to-lead.
 - **Platform-risk hedge:** lead with Low/Med platform-risk use cases in long-term positioning; High-risk ones are still fine as door-openers today.
 
 ## Perspectives to Pressure-Test
 
 - *Are we selling time-savings or revenue?* Revenue stories (missed calls, reviews, speed-to-lead) close faster than efficiency stories. Lead with revenue.
 - *Which of these would a $30/mo SaaS do "well enough"?* Those are door-openers, not moats. The moat rows are the integration-heavy, judgment-heavy ones (quoting, intake, document drafting).
-- *What's missing?* Industry-specific gold likely exists that a generic list can't see — Phase 0 interviews should end with "what's the most annoying 30 minutes of your day?" and feed answers back into this library.
+- *What's missing?* Industry-specific gold likely exists that a generic list can't see — Phase 1 interviews should end with "what's the most annoying 30 minutes of your day?" and feed answers back into this library.

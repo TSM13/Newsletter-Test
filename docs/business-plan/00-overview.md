@@ -1,6 +1,6 @@
 # AI Implementation for Small Business — Business Plan Overview
 
-*Version 1 — 2026-07-12. This is a living document. Every working session should challenge something in it (see `refinement-log.md`).*
+*Version 1.1 — 2026-07-12 (restructured for the builder-first path). This is a living document. Every working session should challenge something in it (see `refinement-log.md`).*
 
 ## The Idea
 
@@ -31,7 +31,7 @@ A business (website + services) that helps small businesses implement AI: custom
 
 **Productized services. Never hourly consulting.**
 
-| Component | Shape | Indicative pricing (validate in Phase 0–1) |
+| Component | Shape | Indicative pricing (validate in Phase 1–2) |
 |---|---|---|
 | Setup packages | Fixed-scope, fixed-price implementation of a named use case | $1,500–3,000 per package |
 | Care retainer | Monitoring, tweaks, monthly report, priority support | $200–500/mo |
@@ -45,34 +45,39 @@ Rules of thumb:
 ## Positioning Strategy
 
 1. **Start with one niche** — working assumption: **home services** (plumbers, HVAC, landscaping, cleaning). Rationale: the ROI story is concrete (a missed call is a lost $300–5,000 job), owners feel the pain daily, and the fixes are highly repeatable. *This is a placeholder until validated — the right first niche is the one where you already know owners who'd take your call.*
-2. **Prove the playbook** with pilots and case studies (Phase 1).
+2. **Prove the playbook** with pilots and case studies (Phase 2).
 3. **Expand niche-by-niche**, not to "everyone" — each expansion reuses ~80% of the delivery playbooks with niche-specific packaging.
-4. The eventual "we serve any small business" website is the *end state* (Phase 4), earned by stacked niche playbooks — not the starting point.
+4. The eventual "we serve any small business" website is the *end state* (Phase 5), earned by stacked niche playbooks — not the starting point.
 
 ## Key Risks and How the Phases De-Risk Them
 
 | Risk | De-risked by |
 |---|---|
-| Nobody pays for this in the chosen niche | Phase 0: 10 owner conversations before building anything |
-| Can deliver once but not repeatably | Phase 1: pilots must produce written playbooks, not just happy clients |
-| Website launches to silence | Phase 2 only starts after Phase 1 proof exists; Phase 3 builds the lead engine |
+| Skill-building becomes permanent procrastination from customer contact | Phase 0 guardrails: hard time-box per demo, "shown to 2 real people" in every done-definition, hard stop at 4 demos |
+| Nobody pays for this in the chosen niche | Phase 1: 10 demo-led owner conversations before selling anything |
+| Can deliver once but not repeatably | Phase 2: pilots must produce written playbooks, not just happy clients |
+| Website launches to silence | Phase 3 only starts after Phase 2 proof exists; Phase 4 builds the lead engine |
 | Founder burns out doing custom work | Productized offers + declining custom asks (rule above) |
 | Platforms eat the use cases | Use-case library (01) tags platform-risk per use case; lean on integration-heavy ones |
 
 ## Plan Structure
 
-- `01-use-case-library.md` — master list of AI use cases for small businesses (the raw material for offers, marketing, and demos)
-- `02-phase-0-validation.md` — pick the niche, define 3 offers, talk to 10 owners
-- `03-phase-1-proof.md` — 2–3 pilots, case studies, delivery playbooks
-- `04-phase-2-presence.md` — website + working demo examples
-- `05-phase-3-sales-engine.md` — repeatable lead flow, full-price clients
-- `06-phase-4-scale.md` — second niche, templatized delivery, hiring (sketch only)
+The founder's chosen path is **builder-first**: develop the building skills and a portfolio of working examples first, then point that portfolio at customers. The portfolio doubles as the validation tool — "can I show you something I built?" is a builder's natural sales opener.
+
+- `01-use-case-library.md` — master list of AI use cases for small businesses (the raw material for demos, offers, and marketing)
+- `02-phase-0-skills-portfolio.md` — build the skills by building 4 time-boxed working demos
+- `03-phase-1-validation.md` — demo-led owner conversations, lock the niche, define 3 offers
+- `04-phase-2-proof.md` — 2–3 pilots, case studies, delivery playbooks
+- `05-phase-3-presence.md` — public website + the demo portfolio packaged for public use
+- `06-phase-4-sales-engine.md` — repeatable lead flow, full-price clients
+- `07-phase-5-scale.md` — second niche, templatized delivery, hiring (sketch only)
 - `refinement-log.md` — assumptions challenged, decisions made, open questions
 
 Phases are **milestone-gated, not calendar-gated**: each one has explicit exit criteria, and you don't start the next until they're met. This works whether the business gets 5 hours a week or 50.
 
 ## Open Questions (answer these to sharpen the plan)
 
-1. **Your background** — sales/marketing, technical/builder, or operations? Shifts whether Phase 0 emphasizes selling practice or building literacy.
-2. **Real capacity** — hours per week and budget for the first 6 months? Sets pacing expectations.
-3. **Which niche do you actually know owners in?** This overrides the home-services default — warm intros beat theoretical niche attractiveness every time.
+1. ~~Your background~~ — **Answered:** builder-first. Skills and portfolio come first; the plan is restructured around it (see `02-phase-0-skills-portfolio.md`).
+2. **Real capacity** — hours per week and budget for the first 6 months? Sets pacing expectations and the Phase 0 time-boxes.
+3. **Which niche do you actually know owners in?** This overrides the home-services default — warm intros beat theoretical niche attractiveness every time. (Demos re-skin in days if this changes.)
+4. **Solo or partner?** A sell-side partner would change the Phase 4 shape significantly.

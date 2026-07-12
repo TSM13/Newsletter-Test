@@ -1,14 +1,14 @@
-# Phase 1 — Proof
+# Phase 2 — Proof
 
 **Milestone (exit criteria):** 2–3 completed pilots, at least 2 written case studies with real numbers, and a documented delivery playbook for each offer piloted.
 
 ## Objective
 
-Prove you can deliver the offers repeatably and capture the evidence (case studies) and the method (playbooks) that everything downstream — website, demos, sales — is built from. A pilot that makes a client happy but produces no playbook and no case study is a failed pilot.
+Prove you can deliver the offers repeatably and capture the evidence (case studies) and the method (playbooks) that everything downstream — the public site, sales — is built from. Delivery is faster than it would have been: the Phase 0 demos are already working prototypes of most offer components. A pilot that makes a client happy but produces no playbook and no case study is a failed pilot.
 
 ## Entry Criteria
 
-- Phase 0 complete: niche locked, 3 offers defined, 2+ pilot candidates identified.
+- Phase 1 complete: niche locked, 3 offers defined, 2+ pilot candidates identified.
 
 ## What You Do
 
@@ -29,11 +29,11 @@ Every pilot produces a **delivery playbook** — the exact, repeatable procedure
 - `workflows/deliver_<offer-name>.md` — step-by-step: discovery questions, accounts/access needed, tool configuration, testing checklist, client training, handoff
 - Supporting scripts in `tools/` where steps are automatable (setup scripts, config templates, reporting)
 
-*(Per repo convention: new workflows get created here deliberately as the core Phase 1 deliverable — each one reviewed together before it's considered "the way we do it.")*
+*(Per repo convention: new workflows get created here deliberately as the core Phase 2 deliverable — each one reviewed together before it's considered "the way we do it.")*
 
 ### 4. Measure, write the case study, ask for referrals
 
-Case study format (one page): who the business is → the problem in their words → what was installed → **numbers: before vs after** → owner quote. This becomes the spine of the Phase 2 website.
+Case study format (one page): who the business is → the problem in their words → what was installed → **numbers: before vs after** → owner quote. This becomes the spine of the Phase 3 website.
 
 End every successful pilot with: a testimonial request, a referral ask ("who else do you know who loses calls like this?"), and a retainer conversation (pilot pricing ends; care plan begins).
 
@@ -41,7 +41,7 @@ End every successful pilot with: a testimonial request, a referral ask ("who els
 
 - `workflows/deliver_*.md` — one delivery playbook per piloted offer
 - `tools/` scripts for the automatable delivery steps and for client reporting (e.g., a monthly "here's what your AI did" report — retention gold for retainers)
-- Case-study drafts (markdown here → published on the Phase 2 site)
+- Case-study drafts (markdown here → published on the Phase 3 site)
 
 ## Output / Exit Criteria
 
